@@ -1,6 +1,6 @@
 # What do we mean by a project's goal?
 
-> The facilities that can be enjoyed and used by the project's intended users (customers).
+> The benefits that can be enjoyed and consumed by the project's intended users (customers).
 
 # Project goals
 
