@@ -2,4 +2,4 @@ Welcome to the chat-app wiki!
 
 # Index
 
-* [Project Goals](/Project-Goals)
+* [Project Goals](./Project-Goals)
