@@ -5,8 +5,7 @@
 # Project goals
 
 1. মানসে বন্দুইন্তর লগে মেসেজে মাতবার লাগি ই অ্যাপ খামো লাগাইতা।
-2. An one-on-one and Small group chat with low delivery latency
-3. Real-time Online presence Detection
-4. Push Notifications 
-5. Record chat histry
-5. Cross Device support
+2. Instant Chat with each other
+3. Borderless communications
+4. Record Communications
+
