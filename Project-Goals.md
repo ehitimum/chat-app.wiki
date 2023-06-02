@@ -5,6 +5,5 @@
 # Project goals
 
 1. মানসে বন্দুইন্তর লগে মেসেজে মাতবার লাগি ই অ্যাপ খামো লাগাইতা।
-2. To provide a platform for users to spend time with their friends, sharing their gossip with each other. 
-3. To provide a fun and bug-free platform that is attractive enough to gain users gradually.
-4. To provide a platform that both satisfies the users' needs and the companies needs.
+2. To provide a platform that will enable communications between people more convenient and faster. 
+3. To provide a fun platform that will satisfy people's tastes and will increase community gradually.
