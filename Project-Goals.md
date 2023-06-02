@@ -5,5 +5,7 @@
 # Project goals
 
 1. মানসে বন্দুইন্তর লগে মেসেজে মাতবার লাগি ই অ্যাপ খামো লাগাইতা।
-2. To provide a platform that will enable communications between people more convenient and faster. 
-3. To provide a fun platform that will satisfy people's tastes and will increase community bonding. 
+2. A one-on-one and Small group chat with low delivery latency
+3. Online presence
+4. Push Notifications
+5. Multiple Device support
