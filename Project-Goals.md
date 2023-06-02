@@ -5,4 +5,4 @@
 # Project goals
 
 1. মানসে বন্দুইন্তর লগে মেসেজে মাতবার লাগি ই অ্যাপ খামো লাগাইতা।
-2. 
+2. Build and sucessfully deploy a web-based chat application where an user can chat with their friends.
