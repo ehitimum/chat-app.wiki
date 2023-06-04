@@ -1,10 +1,12 @@
 # Project Requirement:
 ### 1. User Authentication
 A forum where the registered user will get authenticated for login.
+
 **Events**
 1. User will provide his email or username and password to get recognized.
 2. User cant leave a field empty.
 3. If his information is incorrect then the system will not let him go any further.
+
 **Alternate Events**
 1. After creating a new account users do not need to log in. 
 2. User will be remembered by the system and stay logged in to the browser even after browsers close.
