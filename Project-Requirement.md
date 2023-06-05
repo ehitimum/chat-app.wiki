@@ -1,6 +1,6 @@
 # Project Requirement:
 ### 1. User Authentication
-A forum where the registered user will get authenticated for login.
+A forum where the registered user will get authenticated for login. 
 
 **Events**
 1. User will provide his email or username and password to get recognized.
@@ -13,6 +13,8 @@ A forum where the registered user will get authenticated for login.
 3. If a user forgets his password he can recover the password.
 ### 2. User Registrations
 A forum where an unregistered user will provide his information to get register or create a new account for him. 
+
+
 ### 3. Chat System
 A user can send messages to another user using it. 
 ### User Profile
