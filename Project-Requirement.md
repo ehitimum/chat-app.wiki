@@ -1,16 +1,26 @@
 # Project Requirement:
 ### 1. User Authentication
-A forum where the registered user will get authenticated for login. 
+A forum where the registered user will get authenticated for login.
 
-**Events**
+**Actor** 
+Registered User.
+
+**Pre-condition**
+1. User must have an account for login to success.
+
+**Baisc Flows**
 1. User will provide his email or username and password to get recognized.
-2. User cant leave a field empty.
-3. If his information is incorrect then the system will not let him go any further.
+2. After login he will be redirected to the home page of the system.
+3. After login he will remain logged in the system until he logout.
 
-**Alternate Events**
+**Alternate Flows**
 1. After creating a new account users do not need to log in. 
-2. User will be remembered by the system and stay logged in to the browser even after browsers close.
-3. If a user forgets his password he can recover the password.
+2. If the user provides the wrong input system will prevent his login.
+3. They can't leave an input field empty.
+
+**Post-condition**
+1. System will remember the user's login information until they logged out.
+
 ### 2. User Registrations
 A forum where an unregistered user will provide his information to get register or create a new account for him. 
 
