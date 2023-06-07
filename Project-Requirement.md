@@ -2,26 +2,23 @@
 ## 1. User Authentication
 A forum where the registered user will get authenticated for login.
 
-**Actor**
-1. Registered User.
+**Actor:** Registered User
 
-**Pre-condition**
-1. User must have an account for login to success.
+**Pre-condition:** User must have an account for successful login.
 
-**Baisc Flows**
-1. User will provide his email or username and password to get recognized.
-2. After login he will be redirected to the home page of the system.
-3. After login he will remain logged in the system until he logout.
+**Basic Flow:**
+1. User provides their email or username and password for authentication.
+2. System verifies the provided credentials.
+3. If the credentials are valid, the user is redirected to the home page of the system.
+4. The user remains logged in until they manually log out.
+**Alternate Flows:**
+1. If the user has just created a new account, they do not need to log in separately.
+2. If the user provides incorrect credentials, the system prevents login and displays an error message.
+3. The user cannot leave any input field empty.
 
-**Alternate Flows**
-1. After creating a new account users do not need to log in. 
-2. If the user provides the wrong input system will prevent his login.
-3. They can't leave an input field empty.
+**Post-condition:**The system remembers the user's login information until they log out.
 
-**Post-condition**
-1. System will remember the user's login information until they logged out.
-
-## Use Case: User Registration
+## 2. User Registration
 
 **Actor:** Unregistered User
 
@@ -39,7 +36,7 @@ A forum where the registered user will get authenticated for login.
 
 **Post-condition:** The user remains logged in until they log out themselves.
 
-## Use Case: Account and Password Recovery
+## 3. Account and Password Recovery
 
 **Actor:** Registered User
 
@@ -58,7 +55,7 @@ A forum where the registered user will get authenticated for login.
 2. If the system fails to find the account after providing both email and username, it sends an "account not found" notification.
 3. Users cannot change their password or recover their accounts without email verification.
 
-## Use Case: Chat System
+## 4. Chat System
 
 **Actor:** Registered User
 
@@ -85,7 +82,7 @@ A forum where the registered user will get authenticated for login.
 1. Users can effectively communicate through text messages in real-time within a secure chat system.
 2. The chat system securely stores message history for reference and review.
 
-## Use Case: Online Presence
+## 5. Online Presence
 
 **Actor:** Registered User
 
@@ -98,7 +95,7 @@ A forum where the registered user will get authenticated for login.
 
 **Post-condition:** Users can see the online status of other users, enabling them to determine their availability for communication.
 
-## Use Case: Add Friend
+## 6. Add Friend
 
 **Actor:** Registered User
 
@@ -110,7 +107,7 @@ A forum where the registered user will get authenticated for login.
 
 **Post-condition:** Users can become friends with other users and vice-versa. A user can share their profile link so that people can become their friends.
 
-## Use Case: View Chatlist and Friendlist
+## 7. View Chatlist and Friendlist
 
 **Actor:** Registered User
 
@@ -129,7 +126,7 @@ A forum where the registered user will get authenticated for login.
 
 **Post-condition:** Users can conveniently access and manage their chat conversations and friend connections.
 
-## Use Case: User Profile
+## 8. User Profile
 
 **Actor:** Registered User
 
@@ -148,7 +145,7 @@ A forum where the registered user will get authenticated for login.
 
 **Post-condition:** Users can view and manage their profiles, including personal information and profile pictures, allowing them to present themselves effectively within the system.
 
-## Use Case: Create a Group
+## 9. Create a Group
 
 **Actor:** Registered User
 
@@ -176,7 +173,27 @@ A forum where the registered user will get authenticated for login.
 2. The group is added to the user's group list, and selected members receive notifications about their inclusion in the group.
 
 
+## 10. Block User
 
+**Actor:** Registered User
 
+**Pre-condition:** User must be logged into the system.
 
+**Basic Flow:**
+
+1. User goes to the chat conversation with the user they want to block.
+2. User clicks on the "Block User" button or option.
+3. System asks the user to confirm the block action.
+4. User confirms the block action.
+5. System adds the blocked user to the user's block list.
+6. System prevents the blocked user from sending messages to the user.
+7. System removes the blocked user from the user's chat list and friend list.
+8. System notifies the blocked user that they have been blocked by the user.
+
+**Alternate Flows:**
+
+1. If the user clicks on the "Block User" button by mistake, they can click on the "Unblock User" button to undo the block action.
+2. If the user encounters an error while blocking the user, such as network failure or database error, the system displays an error message and allows the user to retry.
+
+**Post-condition:** User can block another user, preventing them from sending messages and removing them from the user's chat list and friend list. The blocked user receives a notification that they have been blocked by the user.
  
