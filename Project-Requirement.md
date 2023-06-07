@@ -17,7 +17,7 @@ A forum where the registered user will get authenticated for login.
 2. If the user provides incorrect credentials, the system prevents login and displays an error message.
 3. The user cannot leave any input field empty.
 
-**Post-condition:**The system remembers the user's login information until they log out.
+**Post-condition:** The system remembers the user's login information until they log out.
 
 ## 2. User Registration
 
