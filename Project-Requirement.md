@@ -126,7 +126,7 @@ A forum where the registered user will get authenticated for login.
 
 **Post-condition:** Users can conveniently access and manage their chat conversations and friend connections.
 
-## 8. User Profile
+## 8. Update Profile
 
 **Actor:** Registered User
 
