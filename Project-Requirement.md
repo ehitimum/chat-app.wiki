@@ -107,8 +107,80 @@ User will have a online status.
 A user can become friends with other users and vice-versa. A user can share his profile link so that people can become his friends.
 
 ## 7. View Chatlist and friendlist
+User can view their Chat list and friend list.
+
+**Actor**
+1. Registered User
+
+**Pre-condition**
+1. User must be logged into the system.
+
+**Basic Flow**
+
+1. User can view their chat list, which displays all ongoing conversations.
+2. User can select a conversation from the chat list to continue messaging.
+3. User can view their friend list, which displays all accepted friend connections.
+
+**Alternate Flows**
+
+1. If the user has no ongoing conversations, the chat list will be empty.
+2. If the user has no accepted friend connections, the friend list will be empty.
+
+**Post-condition**
+1. Users can conveniently access and manage their chat conversations and friend connections.
 
 ## 8. User Profile
 A user has a profile that consists of his basic information and his profile picture.
+
+**Actor**
+1. Registered User
+
+**Pre-condition**
+1. User must be logged into the system.
+
+**Basic Flow**
+
+1. User can view their own profile, which contains their basic information and profile picture.
+2. User can edit their profile information, such as name, bio, contact details, etc.
+3. Users can upload or change their profile picture.
+
+**Alternate Flows**
+
+1. If the user does not have a profile picture, a default image or placeholder may be displayed.
+2. If the user encounters an error while saving the edited profile information, the system displays an error message and prompts the user to try again.
+
+**Post-condition**
+1. Users can view and manage their profiles, including personal information and profile pictures, allowing them to present themselves effectively within the system.
+
+## 9. Users can Create a Group
+The user can Create a Group with their friends.
+
+**Actor**
+1. Registered User
+
+**Pre-condition**
+1. Users must be logged into the system.
+
+**Basic Flow**
+
+1. Users navigate to the group creation section.
+2. A user provides the necessary details for creating a group, such as group name, description, and privacy settings.
+3. The user selects the members to be added to the group.
+4. User creates the group.
+5. The system creates the group and assigns the user as the group administrator.
+6. The system sends notifications to the selected members about their inclusion in the group.
+7. The created group is added to the user's group list.
+
+**Alternate Flows**
+
+1. If the user does not provide the required details for group creation, the system displays an error message and prompts the user to provide the necessary information.
+2. If the selected members are already part of the group, the system displays a message indicating that they are already members and does not add them again.
+3. If the group creation process encounters an error, such as database failure or network issues, the system displays an error message and allows the user to retry.
+
+**Post-condition**
+1. Users successfully creates a new group and becomes the group administrator. The group is added to the user's group list, and selected members receive notifications about their inclusion in the group.
+
+
+
 
  
