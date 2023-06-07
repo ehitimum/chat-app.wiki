@@ -11,6 +11,7 @@ A forum where the registered user will get authenticated for login.
 2. System verifies the provided credentials.
 3. If the credentials are valid, the user is redirected to the home page of the system.
 4. The user remains logged in until they manually log out.
+
 **Alternate Flows:**
 1. If the user has just created a new account, they do not need to log in separately.
 2. If the user provides incorrect credentials, the system prevents login and displays an error message.
