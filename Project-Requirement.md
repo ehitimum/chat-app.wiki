@@ -81,7 +81,7 @@ A forum where the registered user will get authenticated for login.
 **Post-condition:**
 
 1. Users can effectively communicate through text messages in real-time within a secure chat system.
-2. The chat system securely stores message history for reference and review.
+2. The chat system securely stores message history for reference and review.user
 
 ## 5. Online Presence
 
@@ -100,13 +100,13 @@ A forum where the registered user will get authenticated for login.
 
 **Actor:** Registered User
 
+**Pre-conditions:** Both users who knows each other and uses this software can become friends with this method.
+
 **Basic Flow:**
 
-1. User sends a friend request to another user.
-2. The other user receives the friend request and can accept or reject it.
-3. If the friend request is accepted, both users become friends and can view each other's profiles and chat with each other.
-
-**Post-condition:** Users can become friends with other users and vice-versa. A user can share their profile link so that people can become their friends.
+1. User can share a personalized barcode with another user.
+2. If the other person scans the code both users will become friends and can view each other's profiles and chat with each other.
+3. Additionally they can become friends through sharing their own add friend link.
 
 ## 7. View Chatlist and Friendlist
 
@@ -183,13 +183,10 @@ A forum where the registered user will get authenticated for login.
 **Basic Flow:**
 
 1. User goes to the chat conversation with the user they want to block.
-2. User clicks on the "Block User" button or option.
-3. System asks the user to confirm the block action.
-4. User confirms the block action.
-5. System adds the blocked user to the user's block list.
-6. System prevents the blocked user from sending messages to the user.
-7. System removes the blocked user from the user's chat list and friend list.
-8. System notifies the blocked user that they have been blocked by the user.
+2. System adds the blocked user to the user's block list.
+3. System prevents the blocked user from sending messages to the user.
+4. System removes the blocked user from the user's chat list and friend list.
+5. System notifies the blocked user that they have been blocked by the user.
 
 **Alternate Flows:**
 
@@ -197,4 +194,18 @@ A forum where the registered user will get authenticated for login.
 2. If the user encounters an error while blocking the user, such as network failure or database error, the system displays an error message and allows the user to retry.
 
 **Post-condition:** User can block another user, preventing them from sending messages and removing them from the user's chat list and friend list. The blocked user receives a notification that they have been blocked by the user.
+
+## 11. Chat Histry
+
+**Pre-conditions:** 
+1. To have a chat history user first needs to chat with someone.
+
+**Basic Flows:**
+1. All chat history of uses and groups is saved in a different server.
+2. User can delete their chat history.
+3. They can also delete their own individual single chats.
+
+**Alternate Flows:**
+1. User can't delete a chat which has exceeded the time limit.
  
+
