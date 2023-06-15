@@ -1,6 +1,7 @@
 ## High-Level Design
 
 The chat system is divided into three main components: stateless services, stateful services, and third-party integrations.
+![Design](file:///home/ehitimum/Downloads/Chat%20System%201%20(1).png)
 
 ### Stateless Services
 
